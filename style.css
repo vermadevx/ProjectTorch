@@ -1,0 +1,170 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: arial;
+    border: border-box;
+}
+
+body{
+    background-color: #121212;
+}
+
+.navbar{
+    height: 60px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-bottom: 1px solid hsl(0, 0%, 18.82%);
+}
+
+.nav-left{
+    height: 60px;
+    width: 130px;
+    display: flex;
+}
+
+.navlogo{
+    height: 60px;
+    width: 85px;
+    background-image: url(images/logo.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-left: 0.85rem;
+}
+
+.logo{
+    height: 60px;
+    width: 85px;
+}
+
+.nav-menu {
+    height: 60px;
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.25rem;
+}
+
+.brand-name{
+    height: 60px;
+    width: 85px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.nav-centre{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 25vh;
+    margin-left: 30vh;
+}
+
+.nav-search{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#search-box{
+    height: 25px;
+    width: 515px;
+    background-color: #121212;
+    color: grey;
+    border: 0;
+    padding: 1px 0px;
+    font-size: 1.25rem;
+}
+
+.search-bar{
+    width: 540px;
+    height: 40px;
+    background-color: #121212;
+    border: 1px solid hsl(0, 0%, 18.82%);
+    border-right: none;
+    border-radius: 30px 0px 0px 30px;
+    margin: 0px 0px 0px 32px;
+    padding: 0px 4px 0px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-icon{
+    width: 65px;
+    height: 40px;
+    background-color: #222222;
+    border: 1px solid hsl(0, 0%, 18.82%);
+    border-radius: 0px 30px 30px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    font-size: 1.25rem;
+}
+
+.voice-search{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1px solid hsl(0, 0%, 18.82%);
+    background-color: #222222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.25rem;
+}
+
+.nav-right{
+    height: 40px;
+    width: 215px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.create{
+    height: 40px;
+    width: 105px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #222222;
+    border: 1px solid hsl(0, 0%, 18.82%);
+    border-radius: 30px;
+}
+
+.create i{
+    font-size: 1.25rem;
+    margin-right: 4px;
+}
+
+.notification{
+    height: 40px;
+    width: 40px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    padding: 0px 6px 0px 6px;
+}
+
+.profile-icon{
+    height: 40px;
+    width: 40px;
+    background-color: #222222;
+    border: 1px solid hsl(0, 0%, 18.82%);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 1rem;
+}
