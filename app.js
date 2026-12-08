@@ -22,10 +22,10 @@ menuNotif.forEach(menuNotif => {
 });
 
 navMenu.addEventListener("click" , ()=>{
-    if(menu.style.visibility === "hidden"){
-        menu.style.visibility = "visible";
+    if(menu.style.display === "none"){
+        menu.style.display = "block";
     }
     else{
-        menu.style.visibility = "hidden";
+        menu.style.display = "none";
     }
 });

@@ -190,8 +190,9 @@ header{
 .menu{
     height: 1681px;
     width: 240px;
+    flex-shrink: 0;
     background-color: black;
-    visibility: hidden;
+    display: none;
 }
 
 .menu-home{
@@ -299,4 +300,26 @@ header{
     width: 193px;
     padding: 16px 24px; 
     /* border-bottom: 1px solid hsl(0, 0%, 18.82%); */
+}
+
+.central-container{
+    display: flex;
+    width: 100%;
+    min-height: calc(100vh - 60px);
+}
+
+.content-container{
+    flex: 1;
+    min-width: 0;
+    min-height: calc(100vh - 60px);
+    background-color: #121212;
+    padding: 20px 24px;
+}
+
+.vdCard1{
+    height: 290px;
+    width: 375px;
+    background-color: black;
+    border-radius: 5%;
+    border: 1px solid hsl(0, 0%, 18.82%);
 }
